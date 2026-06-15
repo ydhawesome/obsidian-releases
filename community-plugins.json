@@ -33388,5 +33388,12 @@
     "author": "Latazadehomero",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Create your memory palaces in 3D",
     "repo": "latazadehomero/memory-palace"
+  },
+  {
+    "id": "flash-memo",
+    "name": "Flash Memo",
+    "author": "ydhawesome",
+    "description": "Capture fleeting thoughts instantly. Each memo is saved as a standalone Markdown file in a timeline view.",
+    "repo": "ydhawesome/flash-memo"
   }
 ]
